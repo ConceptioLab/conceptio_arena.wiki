@@ -18,6 +18,7 @@
 - ROOT: unique name for the unit
     - Topics:
     - ```heartbeat``` is a topic inside ROOT that publishes the entities heartbeats.
+    - ```tasks``` is a topic inside ROOT that receives tasks and executes them using VR-Forces
 - SUFFIX1: ```data```
     - Topics:
     - ```kinematics```
